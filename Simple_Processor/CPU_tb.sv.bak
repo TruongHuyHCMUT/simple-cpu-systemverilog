@@ -1,0 +1,78 @@
+module CPU_tb (
+	input logic clk_n, rst_n, Run_n,
+	logic [8:0] Din,
+	logic Done, Cout,
+	logic [7:0] Rin,
+	logic [8:0] opcode, Bus, wire_0, wire_1, wire_2, wire_3, wire_4, wire_5, wire_6, wire_7, wire_8, wire_9, ADDSUB_RESULT
+);
+
+//module CPU (
+//	input logic clk_n, rst_n, Run_n,
+//	input logic [8:0] Din,
+//	output logic Done, Cout,
+//	output logic [7:0] Rin,
+//	output logic [8:0] opcode, Bus, wire_0, wire_1, wire_2, wire_3, wire_4, wire_5, wire_6, wire_7, wire_8, wire_9, ADDSUB_RESULT
+//);
+
+	
+	CPU uut (
+    .clk_n(clk_n),
+    .rst_n(rst_n),
+    .Run_n(Run_n),
+    .Din(Din),
+    .Done(Done),
+    .Cout(Cout),
+    .Rin(Rin),
+    .opcode(opcode),
+    .Bus(Bus),
+    .wire_0(wire_0),
+    .wire_1(wire_1),
+    .wire_2(wire_2),
+    .wire_3(wire_3),
+    .wire_4(wire_4),
+    .wire_5(wire_5),
+    .wire_6(wire_6),
+    .wire_7(wire_7),
+    .wire_8(wire_8),
+    .wire_9(wire_9),
+    .ADDSUB_RESULT(ADDSUB_RESULT)
+  );
+  
+  initial clk_n = 0;
+  always #5 clk_n = ~clk_n;
+  
+  $dumpfile("cpu_tb.vcd");
+  $dumpvars(0, tb_CPU);
+	
+  rst_n = 0;
+    Run_n = 0;
+    Din   = 9'b0;
+    #15 rst_n = 1;
+
+    // Test 1: nạp immediate (MVI) vào R1
+    // opcode = 001 (MVI), dest = R1, immediate = 5
+    Din   = 9'b001001101; // ví dụ
+    Run_n = 1;
+    #20 Run_n = 0;
+
+    // Chờ CPU xử lý
+    #50;
+
+    // Test 2: MV (chuyển giá trị từ R1 sang R2)
+    Din   = 9'b000010001; 
+    Run_n = 1;
+    #20 Run_n = 0;
+
+    #50;
+
+    // Test 3: ADD R2 + R1 -> A (ví dụ opcode = 010)
+    Din   = 9'b010010001;
+    Run_n = 1;
+    #20 Run_n = 0;
+
+    #100;
+
+    $finish;
+  end
+
+endmodule

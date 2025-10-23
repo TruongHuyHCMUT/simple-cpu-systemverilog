@@ -1,0 +1,33 @@
+module ROM (
+input logic CLK,
+input logic [4:0] ADDRESS,
+output logic [8:0] DATA
+);
+MyROM U0 (
+.CLK (CLK ),
+.ADDRESS (ADDRESS ),
+.DATAOUT (DATA )
+);
+endmodule : top_mem
+
+
+module MyROM
+#(parameter int unsigned width = 9,
+parameter int unsigned depth = 32,
+parameter intFile = "inst_mem.mif",
+localparam int unsigned addrBits = 5)
+(
+input logic CLK,
+input logic [addrBits-1:0] ADDRESS,
+output logic [width-1:0] DATAOUT
+);
+logic [width-1:0] rom [0:depth-1];
+// initialise ROM contents
+initial begin
+$readmemh(intFile,rom);
+end
+always_ff @ (posedge CLK)
+begin
+DATAOUT <= rom[ADDRESS];
+end
+endmodule : MyROM

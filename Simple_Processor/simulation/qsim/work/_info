@@ -1,0 +1,142 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Private/Simple_Processor/simulation/qsim
+vController
+Z1 !s110 1755508594
+!i10b 1
+!s100 ?8BT:3^BMgKGVV<b1n1R<1
+IY:2I7lO97c?UcZN7XaF;>3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1755508593
+Z3 8CPU.vo
+Z4 FCPU.vo
+Z5 L0 31
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1755508594.000000
+Z8 !s107 CPU.vo|
+Z9 !s90 -work|work|CPU.vo|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+n@controller
+vController_vlg_vec_tst
+R1
+!i10b 1
+!s100 :]h?_[I^A05cz9b;VcZZM1
+IT0_3`:fD^PMk?7P_:HF333
+R2
+R0
+w1755508592
+Z12 8Waveform1.vwf.vt
+Z13 FWaveform1.vwf.vt
+Z14 L0 29
+R6
+r1
+!s85 0
+31
+R7
+Z15 !s107 Waveform1.vwf.vt|
+Z16 !s90 -work|work|Waveform1.vwf.vt|
+!i113 1
+R10
+R11
+n@controller_vlg_vec_tst
+vCPU
+Z17 !s110 1759931247
+!i10b 1
+!s100 fGFno01m>=zNl;6bT=VHD2
+I604`Tgh3mSlJ0@:McE1W43
+R2
+R0
+w1759931244
+R3
+R4
+R5
+R6
+r1
+!s85 0
+31
+Z18 !s108 1759931247.000000
+R8
+R9
+!i113 1
+R10
+R11
+n@c@p@u
+vCPU_vlg_vec_tst
+R17
+!i10b 1
+!s100 ?aPM>WlOHM6?j=dEVg7bZ2
+I;DWV]i46J=6HM]H]@^[`W1
+R2
+R0
+w1759931243
+8Waveform.vwf.vt
+FWaveform.vwf.vt
+R14
+R6
+r1
+!s85 0
+31
+R18
+!s107 Waveform.vwf.vt|
+!s90 -work|work|Waveform.vwf.vt|
+!i113 1
+R10
+R11
+n@c@p@u_vlg_vec_tst
+vMuxtiplexer
+Z19 !s110 1755247261
+!i10b 1
+!s100 3=dj>^25b[P92kei4A0HN2
+IVm[1fPJ`zAd[fEhg1Y;]=1
+R2
+R0
+w1755247261
+R3
+R4
+R5
+R6
+r1
+!s85 0
+31
+Z20 !s108 1755247261.000000
+R8
+R9
+!i113 1
+R10
+R11
+n@muxtiplexer
+vMuxtiplexer_vlg_vec_tst
+R19
+!i10b 1
+!s100 ZDOa9EDBC4nP=9S5l0CGO3
+I=4]oCzD3bVCKTTaiHMT7Y2
+R2
+R0
+w1755247260
+R12
+R13
+R14
+R6
+r1
+!s85 0
+31
+R20
+R15
+R16
+!i113 1
+R10
+R11
+n@muxtiplexer_vlg_vec_tst

@@ -1,0 +1,348 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Private/Simple_Processor/simulation/modelsim
+vALU
+Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z2 !s110 1755530312
+!i10b 1
+!s100 iLb2e>YM1HOQN3]c8EMhK3
+I`=ab7XGbm;O>fAE8n:9]I1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 !s105 ALU_sv_unit
+S1
+R0
+Z5 w1755397823
+Z6 8D:/Private/Simple_Processor/ALU.sv
+Z7 FD:/Private/Simple_Processor/ALU.sv
+L0 1
+Z8 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z9 !s108 1755530312.000000
+Z10 !s107 D:/Private/Simple_Processor/ALU.sv|
+Z11 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/Private/Simple_Processor|D:/Private/Simple_Processor/ALU.sv|
+!i113 1
+Z12 o-sv -work work
+Z13 !s92 -sv -work work +incdir+D:/Private/Simple_Processor
+Z14 tCvgOpt 0
+n@a@l@u
+vController
+R1
+R2
+!i10b 1
+!s100 MEjfo<_9DZO6?[F799SIa3
+I2zi<@lO4<iCKK]aj>WSc@1
+R3
+Z15 !s105 Controller_sv_unit
+S1
+R0
+Z16 w1755512871
+Z17 8D:/Private/Simple_Processor/Controller.sv
+Z18 FD:/Private/Simple_Processor/Controller.sv
+L0 1
+R8
+r1
+!s85 0
+31
+R9
+Z19 !s107 D:/Private/Simple_Processor/Controller.sv|
+Z20 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/Private/Simple_Processor|D:/Private/Simple_Processor/Controller.sv|
+!i113 1
+R12
+R13
+R14
+n@controller
+vCPU
+R1
+R2
+!i10b 1
+!s100 mHZB@>UR7CZ>gZFVbQXzN1
+IJdN_Wo>Hzk^?f^HNU`Xja2
+R3
+!s105 CPU_sv_unit
+S1
+R0
+w1755511534
+8D:/Private/Simple_Processor/CPU.sv
+FD:/Private/Simple_Processor/CPU.sv
+L0 1
+R8
+r1
+!s85 0
+31
+R9
+!s107 D:/Private/Simple_Processor/CPU.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/Private/Simple_Processor|D:/Private/Simple_Processor/CPU.sv|
+!i113 1
+R12
+R13
+R14
+n@c@p@u
+vD_flipflop
+R1
+R2
+!i10b 1
+!s100 0:nei8;895;1EfK0@[9051
+I9@`jBlZgezlVf<0nlhWJD0
+R3
+Z21 !s105 Register_sv_unit
+S1
+R0
+Z22 w1755421146
+Z23 8D:/Private/Simple_Processor/Register.sv
+Z24 FD:/Private/Simple_Processor/Register.sv
+L0 18
+R8
+r1
+!s85 0
+31
+R9
+Z25 !s107 D:/Private/Simple_Processor/Register.sv|
+Z26 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/Private/Simple_Processor|D:/Private/Simple_Processor/Register.sv|
+!i113 1
+R12
+R13
+R14
+n@d_flipflop
+vDecoder3to8
+R1
+R2
+!i10b 1
+!s100 D_Ed:gWOAHecVNgPLbj:G3
+IS<i8<XPa1nSklgURgda2@0
+R3
+R15
+S1
+R0
+R16
+R17
+R18
+L0 110
+R8
+r1
+!s85 0
+31
+R9
+R19
+R20
+!i113 1
+R12
+R13
+R14
+n@decoder3to8
+vFUllAdder
+R1
+R2
+!i10b 1
+!s100 BX>RjC2jLa1PO@d^E2ZY23
+I^fKi6NmgcZaHUmVhLk@@k1
+R3
+R4
+S1
+R0
+R5
+R6
+R7
+L0 21
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 1
+R12
+R13
+R14
+n@f@ull@adder
+vMux_16X1
+R1
+R2
+!i10b 1
+!s100 kYJ5TTaaMebIcW_3K:B6a1
+I_N7:Wk>@HYe;GVl;EF]c`0
+R3
+Z27 !s105 Muxtiplexer_sv_unit
+S1
+R0
+Z28 w1755528668
+Z29 8D:/Private/Simple_Processor/Muxtiplexer.sv
+Z30 FD:/Private/Simple_Processor/Muxtiplexer.sv
+L0 69
+R8
+r1
+!s85 0
+31
+R9
+Z31 !s107 D:/Private/Simple_Processor/Muxtiplexer.sv|
+Z32 !s90 -reportprogress|300|-sv|-work|work|+incdir+D:/Private/Simple_Processor|D:/Private/Simple_Processor/Muxtiplexer.sv|
+!i113 1
+R12
+R13
+R14
+n@mux_16@x1
+vMux_2X1
+R1
+R2
+!i10b 1
+!s100 7[hW]8aP>B1304ajjohaR2
+IE`E`ZZhAIUzI7@<kI6iRI2
+R3
+R27
+S1
+R0
+R28
+R29
+R30
+L0 115
+R8
+r1
+!s85 0
+31
+R9
+R31
+R32
+!i113 1
+R12
+R13
+R14
+n@mux_2@x1
+vMux_4X1
+R1
+R2
+!i10b 1
+!s100 `e;::_TBb2>KiH^9SV9hd0
+ID287b7RHP?E?aOoiCJ??>1
+R3
+R27
+S1
+R0
+R28
+R29
+R30
+L0 102
+R8
+r1
+!s85 0
+31
+R9
+R31
+R32
+!i113 1
+R12
+R13
+R14
+n@mux_4@x1
+vMux_8X1
+R1
+R2
+!i10b 1
+!s100 zS^KE_UVXgC3hZ0MlAJfX3
+I4DVG0=Jg<`3?De=R6>TV?1
+R3
+R27
+S1
+R0
+R28
+R29
+R30
+L0 88
+R8
+r1
+!s85 0
+31
+R9
+R31
+R32
+!i113 1
+R12
+R13
+R14
+n@mux_8@x1
+vMuxtiplexer
+R1
+R2
+!i10b 1
+!s100 W6VCe`J2Bz3jCJ<:6e;4b3
+IkT;IRN`K<c04RI1j2I16f3
+R3
+R27
+S1
+R0
+R28
+R29
+R30
+L0 1
+R8
+r1
+!s85 0
+31
+R9
+R31
+R32
+!i113 1
+R12
+R13
+R14
+n@muxtiplexer
+vRegister
+R1
+R2
+!i10b 1
+!s100 ^SlI`kenhcG?RZUe6hdLL1
+IaHI_QzRbjCcKTZ`zlDj3h3
+R3
+R21
+S1
+R0
+R22
+R23
+R24
+L0 1
+R8
+r1
+!s85 0
+31
+R9
+R25
+R26
+!i113 1
+R12
+R13
+R14
+n@register
+vtb_CPU
+R1
+R2
+!i10b 1
+!s100 LnQ7WI;b=k0FcXVKlSa4H2
+I;R4165h1m>hOij?3CDf?E0
+R3
+!s105 CPU_tb_sv_unit
+S1
+R0
+w1755530090
+8D:/Private/Simple_Processor/CPU_tb.sv
+FD:/Private/Simple_Processor/CPU_tb.sv
+L0 3
+R8
+r1
+!s85 0
+31
+R9
+!s107 D:/Private/Simple_Processor/CPU_tb.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+D:/Private/Simple_Processor|D:/Private/Simple_Processor/CPU_tb.sv|
+!i113 1
+R12
+R13
+R14
+ntb_@c@p@u

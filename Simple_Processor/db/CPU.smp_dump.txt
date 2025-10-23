@@ -1,0 +1,12 @@
+
+State Machine - |CPU|Controller:control|current_state
+Name current_state.OUT current_state.SUB2 current_state.SUB1 current_state.ADD2 current_state.ADD1 current_state.MVI current_state.MV current_state.IDLE current_state.DECODE 
+current_state.IDLE 0 0 0 0 0 0 0 0 0 
+current_state.MV 0 0 0 0 0 0 1 1 0 
+current_state.MVI 0 0 0 0 0 1 0 1 0 
+current_state.ADD1 0 0 0 0 1 0 0 1 0 
+current_state.ADD2 0 0 0 1 0 0 0 1 0 
+current_state.SUB1 0 0 1 0 0 0 0 1 0 
+current_state.SUB2 0 1 0 0 0 0 0 1 0 
+current_state.OUT 1 0 0 0 0 0 0 1 0 
+current_state.DECODE 0 0 0 0 0 0 0 1 1 
